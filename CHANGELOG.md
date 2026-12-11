@@ -2,6 +2,12 @@
 
 All notable changes to **VikingNutrition** will be documented in this file.
 
+## [0.1.1] - 2026-12-11
+
+### Changed
+- **Shared Core Alignment**: Updated integration for VikingLib v0.5.0 with standardized Jotunn dependency handling and shared UI icon loading in the VikingHub Nutrition tab.
+- **Lossless Configuration Layout**: Standardized configuration sections to two-digit numbered headers while preserving existing player and server settings.
+
 ## [0.1.0] - 2026-11-23
 
 ### Added
