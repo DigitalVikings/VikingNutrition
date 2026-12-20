@@ -8,6 +8,7 @@ using VikingLib.Prefabs;
 using VikingLib.Stats;
 using VikingLib.UI.Hub;
 using VikingLib.UI.Hub.Core;
+using VikingLib.UI.Tooltip;
 using VikingNutrition.Achievements;
 using VikingNutrition.Configuration;
 using VikingNutrition.Core;
@@ -30,6 +31,7 @@ namespace VikingNutrition
         private Harmony? _harmony;
         private NutritionFoodBaseModifier? _foodBaseModifier;
         private NutritionHubTab? _nutritionHubTab;
+        private NutritionTooltipContributor? _tooltipContributor;
         private bool _openedInventoryForHotkey;
 
         private void Awake()
@@ -47,6 +49,9 @@ namespace VikingNutrition
 
             _nutritionHubTab = new NutritionHubTab();
             SyncHubTabRegistration();
+
+            _tooltipContributor = new NutritionTooltipContributor();
+            TooltipDocumentPipeline.RegisterContributor(_tooltipContributor);
 
             CharacterStatsHubTab.OnCollectVitalSources += HandleCollectVitalSources;
             PrefabModifierRegistry.OnObjectDBReady += FoodCatalog.ScanObjectDB;
@@ -111,6 +116,12 @@ namespace VikingNutrition
             VikingHubRegistry.UnregisterTab(NutritionHubTab.TabId);
             _nutritionHubTab?.Dispose();
             _nutritionHubTab = null;
+
+            if (_tooltipContributor != null)
+            {
+                TooltipDocumentPipeline.UnregisterContributor(_tooltipContributor);
+                _tooltipContributor = null;
+            }
 
             AchievementManager.Shutdown();
 

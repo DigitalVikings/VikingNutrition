@@ -2,7 +2,10 @@
 
 All notable changes to **VikingNutrition** will be documented in this file.
 
-## [0.1.1] - 2026-12-11
+## [0.1.1] - 2026-12-20
+
+### Added
+- **Food Signature Stat Dossiers**: Cooked dishes now display their signature nourishment stat directly alongside health, stamina, Eitr, and duration bars in VikingLib's visual item dossiers.
 
 ### Changed
 - **Shared Core Alignment**: Updated integration for VikingLib v0.5.0 with standardized Jotunn dependency handling and shared UI icon loading in the VikingHub Nutrition tab.
