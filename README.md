@@ -1,3 +1,5 @@
+> **Archived & Moved**: Development of **VikingNutrition** has moved to the [DigitalVikings-Valheim](https://github.com/DigitalVikings/DigitalVikings-Valheim/tree/main/mods/VikingNutrition) monorepo. This repository is archived for historical reference.
+
 # VikingNutrition
 
 **VikingNutrition** deepens Valheim's food system natively on **VikingLib**—preserving the iconic 3-slot meal bar while rewarding varied kitchens, thoughtful meal loadouts, and long-term culinary mastery.
